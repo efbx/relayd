@@ -1,0 +1,16 @@
+[package]
+name = "relayd-core"
+version = "0.6.6"
+edition = "2024"
+rust-version = "1.95"
+
+[dependencies]
+http = "1.6.0"
+serde = { version = "1.0.229", features = ["derive", "rc"] }
+axum = { version = "0.8.9", optional = true }
+
+[features]
+backend = ["dep:axum"]
+
+[lints]
+workspace = true
